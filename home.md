@@ -2,5 +2,8 @@
 
 1. [Preparação do ambimente de desenvolvimento](0.preparacao-ambiente)
 
+- Exercícios
+  1. [Lista de produtos](/exercicios/01.lista-de-produtos)
+
 - Apoio
   - [Glossário](/glossario)
