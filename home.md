@@ -5,6 +5,7 @@
 - Exercícios
   1. [Orientações](/exercicios/00.orientacoes)
   1. [Lista de produtos](/exercicios/01.lista-de-produtos)
+  1. [Passar dados para componente filho](/exercicios/02.passar-dados-para-componente-filho)
 
 - Apoio
   - [Glossário](/glossario)
