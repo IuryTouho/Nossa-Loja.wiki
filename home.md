@@ -8,6 +8,7 @@
   1. [Passar dados para componente filho](/exercicios/02.passar-dados-para-componente-filho)
   1. [Passar dados para componente pai](/exercicios/03.passar-dados-para-componente-pai)
   1. [Adicionando navegação](/exercicios/04.adicionando-navegacao)
+  1. [Gerenciando dados - Criação do serviço de carrinho de compras](/exercicios/05.gerenciando-dados)
 
 - Apoio
   - [Glossário](/glossario)
