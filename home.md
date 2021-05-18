@@ -10,7 +10,7 @@
   1. [Adicionando navegação](/exercicios/04.adicionando-navegacao)
   1. [Gerenciando dados - Criação do serviço de carrinho de compras](/exercicios/05.gerenciando-dados)
   1. [Gerenciando dados - Criação da visualização do carrinho de compras](/exercicios/06.criar-visualizacao-carrinho)
-  1. [Gerenciando dados - Obter precços de envio](/exercicios/07.obter-precos-de-envio)
+  1. [Gerenciando dados - Obter preços de envio](/exercicios/07.obter-precos-de-envio)
 
 - Apoio
   - [Glossário](/glossario)
