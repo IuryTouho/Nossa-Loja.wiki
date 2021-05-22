@@ -12,6 +12,7 @@
   1. [Gerenciando dados - Criação da visualização do carrinho de compras](/exercicios/06.criar-visualizacao-carrinho)
   1. [Gerenciando dados - Obter preços de envio](/exercicios/07.obter-precos-de-envio)
   1. [Usando formulários para entrada de usuário](/exercicios/08.usando-formularios-para-entrada-do-usuario)
+  1. [Build da aplicação para deploy](/exercicios/09.build-da-aplicacao)
 
 - Apoio
   - [Glossário](/glossario)
