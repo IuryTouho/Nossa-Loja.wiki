@@ -1,5 +1,7 @@
 # Wiki do Projeto Nossa Loja
 
+> Conceito sobre Angular aqui
+
 1. [Preparação do ambimente de desenvolvimento](0.preparacao-ambiente)
 1. [Orientações](/exercicios/00.orientacoes)
 
