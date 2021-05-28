@@ -1,6 +1,14 @@
 # Wiki do Projeto Nossa Loja
 
-> Conceito sobre Angular aqui
+## Angular
+
+Angular é uma plataforma de construção de aplicações Web, construída em [Typescript](https://www.typescriptlang.org/), muito útil para desenvolvimento de pequenas a grandes aplicações (nível empresarial).  
+Baseado em [web components](https://developer.mozilla.org/pt-BR/docs/Web/Web_Components).
+
+- Porque usar
+  - Encapsula a complexidade de interação HTML, CSS e JS além de ofuscar o código para dificultar uso indevido
+  - Fornece ferramentas para tornar o desenvolvimento mais produtivo
+  - Conjunto completo de bibliotecas bem integradas para desenvolver uma aplicação do começo ao fim, como bibliotecas para: [roteamento](https://angular.io/api/router/Router), [comunicação com backend](https://angular.io/api/common/http/HttpClient) e [gerenciamento de formulários](https://angular.io/api/forms/FormBuilder)
 
 1. [Preparação do ambimente de desenvolvimento](0.preparacao-ambiente)
 1. [Orientações](/exercicios/00.orientacoes)
