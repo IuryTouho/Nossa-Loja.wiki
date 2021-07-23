@@ -23,6 +23,7 @@ Baseado em [web components](https://developer.mozilla.org/pt-BR/docs/Web/Web_Com
   1. [Gerenciando dados - Obter preços de envio](/exercicios/07.obter-precos-de-envio)
   1. [Usando formulários para entrada de usuário](/exercicios/08.usando-formularios-para-entrada-do-usuario)
   1. [Build da aplicação para deploy](/exercicios/09.build-da-aplicacao)
+  1. [Estilização básica com CSS](/exercicios/10.estilizacao-basica-com-css)
 
 - Apoio
   - [Glossário](/glossario)
